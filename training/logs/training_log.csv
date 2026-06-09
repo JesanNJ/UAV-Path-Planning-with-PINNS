@@ -1,0 +1,1 @@
+epoch,total_loss,physics_loss,boundary_loss,obstacle_loss,smoothness_loss,energy_loss,learning_rate
